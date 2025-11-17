@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dash-body">
+
+    <!-- SIDEBAR (SAMA DENGAN DASHBOARD) -->
+    <div class="sidebar">
+        <div class="side-icon"><img src="download (2).svg"></div>
+        <div class="side-icon"><img src="download (3).svg"></div>
+        <div class="side-icon"><img src="download 3.svg"></div>
+        <div class="side-icon"><img src="dashboard4.svg"></div>
+        <div class="side-icon"><img src="seting.svg"></div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="dash-content">
+        <h1 class="dash-title">Product List</h1>
+        
+        <div class="product-table-box">
+            <table class="product-table">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Product Name</th>
+                        <th>Price</th>
+                        <th>Stock</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="product-body">
+                </tbody>
+            </table>
+            <button class="btn-add" onclick="openAddForm()">tambah produk</button>
+        </div>
+        
+    </div>
+
+    <!-- Form Add Product -->
+    <div id="addForm" class="add-form">
+        <h3>Tambah produk</h3>
+
+        <input type="text" id="newName" placeholder="Product Name">
+        <input type="number" id="newPrice" placeholder="Price">
+        <input type="number" id="newStock" placeholder="Stock">
+
+        <button onclick="saveProduct()" class="btn-save">simpan</button>
+        <button onclick="closeAddForm()" class="btn-cancel">batal</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
